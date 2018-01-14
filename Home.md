@@ -1,6 +1,6 @@
 # About ftp-kr.json
 
-* **altServer** (object[]) - alternate servers
+* **altServer** (object[]) - alternate servers. It has similar properties with root manifest
 * **autoUpload** (boolean) - Upload file when save
 * **autoDelete** (boolean) - Delete FTP file when delete in workspace
 * **autoDownload** (boolean) - It will check modification of every opening and download if it modified
@@ -20,8 +20,8 @@
 * **fileNameEncoding**  - Filename encoding for FTP. Encoding with iconv-lite.
  See all supported encodings: https://github.com/ashtuchkin/iconv-lite/wiki/Supported-Encodings
 * **ignoreWrongFileEncoding** (boolean) - Suppress of the file encoding error assumption
-* **createSyncCache** (boolean) - Create sync.json file for next FTP access(Not effective ' -';)
-* **autoDownloadRefreshTime** (integer) - Milliseconds. Auto refresh after this value when set 'autoDownload' as true. default is 1000
+* **createSyncCache** (boolean) (**DEPRECATED: sync cache feature is removed**) - Create sync.json file for next FTP access(Not effective ' -';)
+* **autoDownloadRefreshTime** (integer) (**DEPRECATED: Use refreshTime instead**) - Milliseconds. Auto refresh after this value when set 'autoDownload' as true. default is 1000
 * **refreshTime** (integer) - Milliseconds. re-list remote files After this duration. 'autoDownload' is affected by this property. default is 1000
 * **showGreeting** (boolean) - Show FTP Greeting message. SFTP is not supported
 * **ftpOverride** 
