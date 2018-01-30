@@ -10,6 +10,8 @@
 * **autoDelete** (boolean) - Delete FTP file when delete in workspace (default: false)
 * **autoDownload** (boolean) - It will check modification of every opening and download if it modified (default: false)
 * **autoDownloadAlways** (number) - Check server modification at set time intervals and download it. If it is zero, feature is disabled (default: 0)
+* **viewSizeLimit** (number) - Bytes. File download size limit in ftp tree view (default: 4MiB)
+* **downloadTimeExtraThreshold** (number) - Milliseconds. To avoid upload just downloaded file (default: 1000)
 * **logLevel** (enum: VERBOSE, NORMAL) - Log level setting for debug (default: NORMAL)
 * **ignore** (string[]) - Ignore file or directory list. Is NOT glob pattern
 * **protocol** (enum: ftp, sftp, ftps) - Connection protocol
