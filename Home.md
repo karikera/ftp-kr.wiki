@@ -1,5 +1,7 @@
 # About ftp-kr.json
 
+You can find this description in ftp-kr.json auto completion hints.
+
 * **closure**  (**DEPRECATED: Closure Compiler feature is splitted. If you want to use, Please download Closure Compiler extension.**)
 * **disableFtp**  (**DEPRECATED: This option is deleted**)
 * **altServer** (object[]) - alternate servers. It has similar properties with root manifest
